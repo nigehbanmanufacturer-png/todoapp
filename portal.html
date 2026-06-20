@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Todo Portal</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Todo Home</h1>
+      <p>View task counts and pending items here on the home page.</p>
+    </header>
+
+    <section class="card portal-card">
+      <div class="portal-buttons">
+        <a class="primary button-link" href="index.html">Pending tasks</a>
+        <a class="secondary button-link" href="done.html">Completed tasks</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="section-header">
+        <h2>Home Summary</h2>
+      </div>
+      <div id="portal-summary" class="summary-grid"></div>
+    </section>
+
+    <section class="card">
+      <div class="section-header">
+        <h2>Pending Tasks</h2>
+      </div>
+      <div id="portal-list" class="task-list"></div>
+    </section>
+  </main>
+</body>
+</html>

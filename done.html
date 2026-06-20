@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Done Tasks</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Completed Tasks</h1>
+      <p>This page shows only tasks that are marked as done.</p>
+      <div id="current-time" class="current-time"></div>
+    </header>
+
+    <section class="card">
+      <div class="section-header">
+        <h2>Done Tasks</h2>
+        <div>
+          <a class="link-button" href="index.html">Back to pending tasks</a>
+        </div>
+      </div>
+
+      <div class="filters">
+        <label>
+          Search by date
+          <input type="date" id="search-date" />
+        </label>
+        <label>
+          Search by text
+          <input type="text" id="search-text" placeholder="Title or description" />
+        </label>
+        <label>
+          Department
+          <select id="search-dept">
+            <option value="">All departments</option>
+            <option value="Chemical Department">Chemical Department</option>
+            <option value="QC Lab">QC Lab</option>
+            <option value="Filling & Packaging Department">Filling & Packaging Department</option>
+            <option value="Printing & Coding Station">Printing & Coding Station</option>
+            <option value="Finishing & Final Packing Department">Finishing & Final Packing Department</option>
+            <option value="Store / Warehouse Department">Store / Warehouse Department</option>
+            <option value="Security & Admin Department">Security & Admin Department</option>
+            <option value="Janitorial / Housekeeping Department">Janitorial / Housekeeping Department</option>
+            <option value="HVAC / Maintenance Department">HVAC / Maintenance Department</option>
+          </select>
+        </label>
+        <label>
+          Assigned user
+          <input type="text" id="search-user" placeholder="User name" />
+        </label>
+        <button id="clear-filters" class="secondary">Clear filters</button>
+      </div>
+
+      <div id="done-list" class="task-list"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

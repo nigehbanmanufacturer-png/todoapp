@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Real-Time Todo List</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Daily Todo List</h1>
+      <p>Add tasks for each day, move completed tasks to the done page, and filter by date or department.</p>
+      <div id="current-time" class="current-time"></div>
+    </header>
+
+    <section class="card summary-card">
+      <div class="summary-grid" id="home-summary">
+        <div class="summary-item">
+          <h3>Pending</h3>
+          <p id="pending-count">0 tasks</p>
+        </div>
+        <div class="summary-item">
+          <h3>Done</h3>
+          <p id="done-count">0 tasks</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="task-form-section" class="card">
+      <h2>Add New Task</h2>
+      <p class="note">Write the title and description in Roman Urdu. The app will convert common words to English when the task is added.</p>
+      <form id="task-form" class="form-grid">
+        <label>
+          Task Title
+          <input type="text" id="task-title" placeholder="e.g. kharidari ka samaan" required />
+        </label>
+        <label>
+          Description
+          <textarea id="task-desc" placeholder="e.g. aaj ka report taiyar karna"></textarea>
+        </label>
+        <label>
+          Assigned To
+          <input type="text" id="task-user" placeholder="Enter user name" required />
+        </label>
+        <label>
+          Department
+          <select id="task-dept" required>
+            <option value="">Select department</option>
+            <option value="Chemical Department">Chemical Department</option>
+            <option value="QC Lab">QC Lab</option>
+            <option value="Filling & Packaging Department">Filling & Packaging Department</option>
+            <option value="Printing & Coding Station">Printing & Coding Station</option>
+            <option value="Finishing & Final Packing Department">Finishing & Final Packing Department</option>
+            <option value="Store / Warehouse Department">Store / Warehouse Department</option>
+            <option value="Security & Admin Department">Security & Admin Department</option>
+            <option value="Janitorial / Housekeeping Department">Janitorial / Housekeeping Department</option>
+            <option value="HVAC / Maintenance Department">HVAC / Maintenance Department</option>
+          </select>
+        </label>
+        <label>
+          Date
+          <input type="date" id="task-date" required />
+        </label>
+        <div class="button-row">
+          <button type="submit" class="primary">Add Task</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="card">
+      <div class="section-header">
+        <h2>Pending Tasks</h2>
+        <div>
+          <a class="link-button" href="done.html">View completed tasks</a>
+        </div>
+      </div>
+
+      <div class="filters">
+        <label>
+          Search by date
+          <input type="date" id="search-date" />
+        </label>
+        <label>
+          Search by text
+          <input type="text" id="search-text" placeholder="Title or description" />
+        </label>
+        <label>
+          Department
+          <select id="search-dept">
+            <option value="">All departments</option>
+            <option value="Chemical Department">Chemical Department</option>
+            <option value="QC Lab">QC Lab</option>
+            <option value="Filling & Packaging Department">Filling & Packaging Department</option>
+            <option value="Printing & Coding Station">Printing & Coding Station</option>
+            <option value="Finishing & Final Packing Department">Finishing & Final Packing Department</option>
+            <option value="Store / Warehouse Department">Store / Warehouse Department</option>
+            <option value="Security & Admin Department">Security & Admin Department</option>
+            <option value="Janitorial / Housekeeping Department">Janitorial / Housekeeping Department</option>
+            <option value="HVAC / Maintenance Department">HVAC / Maintenance Department</option>
+          </select>
+        </label>
+        <label>
+          Assigned user
+          <input type="text" id="search-user" placeholder="User name" />
+        </label>
+        <button id="clear-filters" class="secondary">Clear filters</button>
+      </div>
+
+      <div id="pending-list" class="task-list"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

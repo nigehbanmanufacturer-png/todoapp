@@ -1,0 +1,284 @@
+:root {
+  color-scheme: dark;
+  color: #f4f4f4;
+  background: #121212;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #1c1c1c 0%, #0f0f0f 100%);
+}
+
+.container {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+header {
+  margin-bottom: 24px;
+}
+
+.current-time {
+  margin-top: 10px;
+  color: #8ac8ff;
+  font-size: 0.95rem;
+}
+
+.current-user-entry {
+  margin-top: 16px;
+}
+
+.current-user-entry label {
+  display: grid;
+  gap: 8px;
+  max-width: 320px;
+}
+
+.remarks-input {
+  width: 100%;
+  margin-top: 8px;
+  min-height: 80px;
+  border: 1px solid #333;
+  border-radius: 10px;
+  background: #121212;
+  color: #f4f4f4;
+  padding: 10px 12px;
+  resize: vertical;
+}
+
+.task-remarks {
+  margin: 14px 0 0;
+  color: #dcdcdc;
+}
+
+.role-switch {
+  margin-top: 14px;
+  display: inline-flex;
+  gap: 8px;
+}
+
+.role-button {
+  border: 1px solid #444;
+  background: #191919;
+  color: #f4f4f4;
+  padding: 8px 14px;
+  border-radius: 10px;
+}
+
+.role-button.active {
+  background: #2d8cf0;
+  border-color: #2d8cf0;
+}
+
+.hidden {
+  display: none;
+}
+
+h1,
+h2 {
+  margin: 0 0 12px;
+}
+
+p {
+  margin: 0;
+  color: #c1c1c1;
+}
+
+.card {
+  background: #1e1e1e;
+  border: 1px solid #2c2c2c;
+  border-radius: 14px;
+  padding: 22px;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin-bottom: 14px;
+  font-size: 0.95rem;
+}
+
+.form-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.button-row {
+  display: flex;
+  justify-content: flex-end;
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 12px 14px;
+  margin-top: 6px;
+  border-radius: 10px;
+  border: 1px solid #333;
+  background: #121212;
+  color: #f4f4f4;
+}
+
+textarea {
+  min-height: 86px;
+  resize: vertical;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 18px;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.primary {
+  background: #2d8cf0;
+  color: white;
+}
+
+.secondary {
+  background: #333;
+  color: #ddd;
+}
+
+.link-button,
+.button-link {
+  display: inline-block;
+  background: #444;
+  color: #f4f4f4;
+  padding: 10px 16px;
+  border-radius: 10px;
+  text-decoration: none;
+}
+
+.portal-card {
+  text-align: center;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 14px;
+}
+
+.summary-item {
+  background: #151515;
+  border: 1px solid #2c2c2c;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.summary-item h3 {
+  margin: 0 0 8px;
+  font-size: 1rem;
+}
+
+.summary-item p {
+  margin: 0;
+  color: #c1c1c1;
+  font-size: 0.95rem;
+}
+
+.portal-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+}
+
+.button-link {
+  padding: 14px 24px;
+}
+
+.section-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.filters {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+
+.task-list {
+  display: grid;
+  gap: 12px;
+}
+
+.task-item {
+  border: 1px solid #333;
+  border-radius: 12px;
+  padding: 16px;
+  background: #141414;
+}
+
+.task-item h3 {
+  margin: 0 0 10px;
+}
+
+.task-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  color: #9a9a9a;
+  font-size: 0.92rem;
+}
+
+.task-actions {
+  margin-top: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.task-actions button {
+  min-width: 120px;
+}
+
+.task-actions .done {
+  background: #22c55e;
+  color: #040d0b;
+}
+
+.task-actions .remove {
+  background: #dc2626;
+  color: white;
+}
+
+.empty-state {
+  color: #8a8a8a;
+  padding: 20px 12px;
+  border: 1px dashed #333;
+  border-radius: 12px;
+  text-align: center;
+}
+
+@media (max-width: 760px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .button-row {
+    justify-content: stretch;
+  }
+
+  .section-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
